@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="APG.css">
+</head>
+<body>
+
+<!-- Password Generator Wrapper -->
+  <div id="password-wrapper">
+    <h2>Password Generator</h2>
+
+    <label for="length">Password Length:</label>
+    <input type="number" id="length" min="4" max="50" value="12">
+
+    <label><input type="checkbox" id="uppercase" checked> Include Uppercase</label>
+    <label><input type="checkbox" id="lowercase" checked> Include Lowercase</label>
+    <label><input type="checkbox" id="numbers" checked> Include Numbers</label>
+    <label><input type="checkbox" id="special" checked> Include Special Characters</label>
+
+    <input type="text" id="password" readonly placeholder="Your password will appear here">
+    <button id="generateBtn">Generate Password</button>
+  </div>
+
+  <script src="APG.js"></script>
+</body>
+</html>

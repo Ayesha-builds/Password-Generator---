@@ -1,0 +1,87 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #f3f8ff, #e6f0fa);
+  position: relative;
+  overflow: hidden;
+  gap: 20px;
+}
+
+/* Watermark */
+body::before {
+  content: "PASSWORD";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-30deg);
+  font-size: 100px;
+  font-weight: bold;
+  color: rgba(0, 0, 0, 0.05);
+  pointer-events: none;
+  z-index: 0;
+  white-space: nowrap;
+}
+
+#password-wrapper {
+  position: relative;
+  z-index: 1;
+  background-color: #fff;
+  padding: 20px 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  width: 320px;
+  text-align: center;
+}
+
+#password-wrapper h2 {
+  margin-bottom: 15px;
+}
+
+#password-wrapper label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+#password-wrapper input[type="number"],
+#password-wrapper input[type="text"] {
+  width: 100%;
+  padding: 10px 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+#password-wrapper input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+#password-wrapper button {
+  background-color: #4c76af;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+  width: 100%;
+}
+
+#password-wrapper button:hover {
+  background-color: #3a5c8a;
+}
+
+img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 8px;
+}
